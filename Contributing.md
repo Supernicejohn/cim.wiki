@@ -7,6 +7,6 @@ Feel free to make new files and suggest how to better load your part into the pr
 * Refactoring of old code is welcome.
 
 Other than that, do create GitHub Issues to either assign some new functionality to yourself, or leave it unassigned to make a feature request or bug report.
-If this project really gets going and has contributors, there will be a file like `contributors.txt` where everyone can add their preffered username and what they worked on. Testers are more than welcome!
+If this project really gets going and has contributors, there will be a file like `contributors.txt` where everyone can add their preferred username and what they worked on. Testers are more than welcome!
 
 If there are any questions feel free to reach out either here or on computercraft.cc.
